@@ -40,4 +40,4 @@ Select a preview to open the full image. Client contact details and the example 
 
 This source snapshot has no Maven or Gradle build file. `StockManager.java` references `service.DatabaseManager` and `model.ProductRepository`, which are absent from the repository. A clean build requires restoring those types and configuring a JDK, the JavaFX SDK, and a SQLite JDBC driver.
 
-[Portfolio](https://mattoussii.github.io/#projects)
+[Portfolio](https://aymen-mattoussi-portfolio.pages.dev/#projects)
